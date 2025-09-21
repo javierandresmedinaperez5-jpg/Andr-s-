@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para Ti Mi Princesa</title>
+  <style>
+    body {
+      background: #fffde7;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      min-height: 100vh;
+      font-family: 'Segoe UI', 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    h1 {
+      color: #ffc107;
+      margin-top: 60px;
+      font-size: 3em;
+      text-shadow: 2px 2px 8px #fff176;
+    }
+    #gift-btn {
+      margin-top: 40px;
+      background: #ffd600;
+      color: #fff;
+      border: none;
+      border-radius: 25px;
+      padding: 15px 40px;
+      font-size: 1.4em;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.2s;
+      box-shadow: 0 4px 12px #ffe082;
+    }
+    #gift-btn:hover {
+      background: #ffca28;
+    }
+    #regalo {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 40px;
+    }
+    #flores-gif {
+      width: 320px;
+      max-width: 90vw;
+      border-radius: 12px;
+      margin-top: 20px;
+      box-shadow: 0 2px 20px #fffde7;
+    }
+  </style>
+</head>
+<body>
+  <h1>Para Ti Mi Princesa</h1>
+  <button id="gift-btn">Ver tu regalo</button>
+  <div id="regalo">
+    <audio id="audio-tiroteo" src="https://getsnap.link/aG1TQEvm8zB?share_arg3=copy%20link"></audio>
+    <img id="flores-gif" src="https://media.giphy.com/media/huCuSBeNaR3mM6ea4s/giphy.gif" alt="Flores Amarillas">
+  </div>
+  <script>
+    const btn = document.getElementById('gift-btn');
+    const regalo = document.getElementById('regalo');
+    const audio = document.getElementById('audio-tiroteo');
+    btn.addEventListener('click', function() {
+      btn.style.display = 'none';
+      regalo.style.display = 'flex';
+      audio.play();
+    });
+  </script>
+</body>
+</html>
